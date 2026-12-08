@@ -35,16 +35,16 @@ The tests showed the expected labels and pinpointed the inclusive boundaries at 
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+testSumEvenNumbers, testOddNumbers, and testEmpty all threw ArrayIndexOutOfBoundsException.
 
 ## What was the issue in the code?
--
+The loop tried to read values[values.length], and the sum started at 1.
 
 ## What change did you make to fix it?
--
+I changed the loop condition to i < values.length and started the sum at zero.
 
 ## How did the tests help guide your fix?
--
+The empty test exposed the invalid index quickly. The odd-only and mixed tests confirmed that the sum starts at zero and includes only even numbers.
 
 ---
 
