@@ -4,7 +4,7 @@
 Brennan Gonnermann
 
 ## GitHub Repository URL
-Pending publication.
+https://github.com/Halkrenn/cmsc115-unit8lab1
 
 # Commit 1: Initial Commit
 
@@ -67,26 +67,26 @@ The tests checked reversed, ascending, and single-value ranges. Together they co
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+Task 1 was the most direct because the boundary assertions gave the expected output at each cutoff.
 
 ## Which task was the most difficult? Why?
--
+Task 2 had two defects. The out-of-bounds error prevented the tests from revealing the extra 1 in the sum until the loop was fixed.
 
 ## How did Git help you track your progress through the debugging process?
--
+Each fix had its own commit, so its diff showed the method change and corresponding test notes together.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+A small commit is easier to review and revert if it introduces a regression.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+I learned to check the reported failure, fix one behavior at a time, and rerun the tests. Edge cases made the boundary and index errors easier to find.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+I completed the overall reflection and ran all three JUnit classes together. All eight tests passed.
 
 ## Why is it useful to document your work after completing a programming task?
--
+The README records which cases failed, why the fixes work, and how the changes were verified.
