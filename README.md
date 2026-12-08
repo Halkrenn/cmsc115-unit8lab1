@@ -1,36 +1,34 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Brennan Gonnermann
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
-
----
+Pending publication.
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+The original BuggyProgram.java, three supplied JUnit test classes, the Maven configuration, and the README template.
 
 ## What was the purpose of this commit?
--
+It recorded a clean baseline before any fixes.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+Both testGrades and testEdges failed.
 
 ## What was the issue in the code?
--
+The Exceeds and Meets labels were reversed. Strict greater-than comparisons put scores of 90 and 80 in the wrong categories.
 
 ## What change did you make to fix it?
--
+I checked for a score of at least 90 first, then a score of at least 80, and returned Does Not Meet for lower scores.
 
 ## How did the tests help guide your fix?
--
+The tests showed the expected labels and pinpointed the inclusive boundaries at 80 and 90.
 
 ---
 
