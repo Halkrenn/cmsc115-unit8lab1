@@ -51,16 +51,16 @@ The empty test exposed the invalid index quickly. The odd-only and mixed tests c
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+testSumRangeReverseOrder expected 15 for the range from 5 to 1. The method returned 0.
 
 ## What was the issue in the code?
--
+The loop started at the first argument, so it never ran when the first argument was larger.
 
 ## What change did you make to fix it?
--
+I calculated the lower and upper bounds, summed from the lower bound up to the upper bound, and added the upper bound once at the end.
 
 ## How did the tests help guide your fix?
--
+The tests checked reversed, ascending, and single-value ranges. Together they confirmed that both endpoints count.
 
 ---
 
